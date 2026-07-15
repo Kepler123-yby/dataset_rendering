@@ -1,0 +1,57 @@
+target:
+  category_id: 1
+  shading_angle: 30
+
+  location:
+    x: [-1, 1]
+    y: [-1, 1]
+    z: [0.2, 1]
+
+  materials:
+    Roughness: [0.05, 0.8]
+    Specular: [0, 1]
+
+obstacle:
+  shading_angle: 30
+
+  scale: [0.001, 0.001, 0.001]
+
+  num_visible: [5, 8]
+
+  none_rate: 0.2
+  
+  obstruction_level: 
+    radio: [0.7, 0.5, 0.3]
+    weights: [0.4, 0.3, 0.3]
+
+lighting:
+  energy: 
+    min: 80
+    max: 100
+
+  warm: [1.0, 0.9, 0.75]
+  cold: [0.85, 0.92, 1.0]
+
+  location:
+    radius_min: 0.35
+    radius_max: 1.5
+    elevation_min: 5
+    elevation_max: 89
+
+camera:
+  K: [[572.4114, 0, 325.2611], [0, 573.57043, 242.04899], [0, 0, 1]]
+  
+  size: [640, 480]
+
+  location:
+    radius_min: 0.35
+    radius_max: 1.0
+    elevation_min: 0
+    elevation_max: 60
+    # 方案 A：实际相机方位角相对参考方向的 ± 扩散范围（度）。
+    # 应 <= obstacle 摆放楔形的半角（当前 45°），确保相机始终朝向遮挡物那一侧
+    azimuth_spread: 30
+
+  rotation:
+    angles: [0, 60, 120, 180, 240, 300]
+    weights: [0.2, 0.16, 0.16, 0.16, 0.16, 0.16]

@@ -1,0 +1,9 @@
+models:
+  dir: "asserts/models"
+
+real:
+  name: "energy_unit"
+  dir: "output/bop_data/lm"
+
+  split_rate: 0.7
+  
