@@ -1,0 +1,8 @@
+{
+  "source_root": "output/bop_data/lm/train_pbr",
+  "output_root": "datasets",
+  "categories": ["rgb", "mask", "mask_visib"],
+  "filename_template": "{index:06d}{suffix}",
+  "scene_id_index": 0,
+  "overwrite": false
+}
