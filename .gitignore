@@ -3,3 +3,6 @@ backgrouds/**
 asserts/**
 output/**
 .vscode
+.agent
+.claude
+.codex
